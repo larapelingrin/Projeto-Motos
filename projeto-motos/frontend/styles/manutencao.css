@@ -1,0 +1,172 @@
+/* Configurações gerais */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #17191b;
+  background-color: #f2f3f2;
+}
+
+/* Cabeçalho */
+.cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 5%;
+  background-color: #ffffff;
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  color: #17191b;
+  text-decoration: none;
+}
+
+.logo-principal {
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  line-height: 1;
+}
+
+.logo-secundario {
+  margin-top: 4px;
+  font-size: 9px;
+  letter-spacing: 4px;
+}
+
+.ponto {
+  color: #a8c832;
+}
+
+.link-voltar {
+  color: #333638;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.link-voltar:hover {
+  color: #829f1e;
+}
+
+/* Conteúdo principal */
+.principal {
+  padding: 55px 5% 70px;
+}
+
+.introducao {
+  max-width: 650px;
+  margin: 0 auto 35px;
+  text-align: center;
+}
+
+.etiqueta {
+  color: #829f1e;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.introducao h1 {
+  margin: 12px 0;
+  font-size: 34px;
+  font-weight: normal;
+}
+
+.introducao p {
+  color: #62686a;
+  line-height: 1.6;
+}
+
+#inscricao form {
+  background-color: #141923;
+  padding: 2.2rem;
+  border-radius: 12px;
+  border: 1px solid #2a3447;
+  box-shadow: 0 10px 30px rgba(255, 255, 255, 0.35);
+  max-width: 480px;
+  margin: 2rem auto 0 auto;
+  text-align: left;
+}
+#inscricao form br {
+  display: none;
+}
+
+#inscricao form div {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.3rem;
+}
+
+#inscricao form label {
+  font-size: 0.9rem;
+  color: #94a3b8;
+  margin-bottom: 0.45rem;
+  font-weight: 500;
+}
+
+#inscricao form input {
+  width: 100%;
+  background-color: #f6f7f8;
+  border: 1px solid #94acd9;
+  border-radius: 8px;
+  padding: 0.9rem 1rem;
+  color: #f1f5f9;
+  font-size: 0.95rem;
+  font-family: inherit;
+  transition: border-color 0.25s, box-shadow 0.25s;
+  box-sizing: border-box;
+}
+
+#inscricao form input::placeholder {
+  color: #64748b;
+}
+
+#inscricao form input:focus {
+  outline: none;
+  border-color: #8c9bff;
+  box-shadow: 0 0 0 3px rgb(239, 237, 237);
+}
+
+#inscricao form button[type="submit"] {
+  width: 100%;
+  background-color: #000ce6;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 1rem;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  transition: background-color 0.25s, transform 0.2s;
+}
+
+#inscricao form button[type="submit"]:hover {
+  background-color: #00c853;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  #inscricao form {
+    padding: 1.5rem;
+  }
+}
+
+
+/* Rodapé */
+.rodape {
+  padding: 25px 5%;
+  background-color: #17191b;
+  color: #ffffff;
+  text-align: center;
+  font-size: 12px;
+}
+
+.rodape p {
+  margin: 6px 0;
+}
